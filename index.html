@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gaurav Hardware, Hajipur - wholesale and trading of pipe fittings, sanitary ware, hardware, hand tools, power tools and accessories.">
+<title>Gaurav Hardware | Wholesale & Trading</title>
+<style>
+:root{--navy:#102b4e;--blue:#174b83;--orange:#f59e0b;--ink:#182536;--muted:#64748b;--paper:#f5f7fa;--white:#fff;--line:#e4eaf1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 14px #102b4e12}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:13px 0}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;color:var(--navy);letter-spacing:.3px}.logo{width:46px;height:46px;border-radius:13px;background:var(--navy);display:grid;place-items:center;color:var(--orange);font-size:25px}.brand small{display:block;font-size:10px;letter-spacing:2px;color:#64748b}
+nav{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700}nav a:hover{color:#d97706}.nav-cta,.btn{background:var(--orange);color:#172b42;padding:11px 17px;border-radius:9px;font-weight:800;display:inline-block;border:0;cursor:pointer}
+.hero{background:linear-gradient(115deg,#0d2543,#174b83);color:white;padding:76px 0 68px;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:440px;height:440px;border:70px solid #ffffff0b;border-radius:50%;right:-100px;top:-150px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:38px;position:relative;z-index:1}.eyebrow{color:#ffd27a;font-weight:800;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:14px 0}.hero h1 span{color:#ffb52e}.hero p{color:#d9e6f5;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn-outline{border:1px solid #ffffff88;color:#fff;padding:10px 16px;border-radius:9px;font-weight:800}
+.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:20px;padding:25px;backdrop-filter:blur(6px)}.hero-card .tool{font-size:75px;text-align:center}.hero-card h3{text-align:center;margin:0}.hero-card p{text-align:center;font-size:13px;margin-bottom:0}
+.trust{background:#fff;padding:18px 0;border-bottom:1px solid var(--line)}.trust-row{display:flex;justify-content:space-around;gap:18px;flex-wrap:wrap;color:#334155;font-size:13px;font-weight:800}.trust span{color:#d97706;margin-right:7px}
+section{padding:66px 0}.section-head{text-align:center;margin-bottom:30px}.section-head .eyebrow{color:#b77910}.section-head h2{font-size:32px;margin:5px 0;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.category{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px;transition:.2s}.category:hover{transform:translateY(-4px);box-shadow:0 12px 30px #102b4e12}.cat-icon{width:52px;height:52px;border-radius:13px;background:#fff4dc;display:grid;place-items:center;font-size:27px}.category h3{margin:13px 0 5px;color:var(--navy)}.category p{color:var(--muted);font-size:13px;margin:0}
+.feature-band{background:#eaf0f7}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.feature{padding:20px;background:#fff;border-radius:13px}.feature b{color:var(--navy)}.feature p{font-size:13px;color:var(--muted);margin-bottom:0}
+.brands{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}.brand-pill{background:#fff;border:1px solid var(--line);padding:16px 28px;border-radius:12px;font-size:20px;font-weight:900;color:var(--navy);letter-spacing:1px}
+.contact{background:var(--navy);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#cbd8e8}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-card{background:#ffffff12;border:1px solid #ffffff26;border-radius:15px;padding:24px}.contact-card p{color:#d7e3f1}.contact-card strong{color:#ffca68}.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.contact .btn{background:#25d366;color:#fff}.contact .btn-outline{border-color:#ffffff66}
+footer{background:#091a2d;color:#b9c6d6;padding:23px 0;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.admin-toggle{position:fixed;right:16px;bottom:16px;z-index:30;background:#102b4e;color:white;border:0;border-radius:50px;padding:12px 17px;font-weight:800;box-shadow:0 6px 20px #0003;cursor:pointer}
+.modal{display:none;position:fixed;inset:0;background:#071629b8;z-index:40;padding:18px;overflow:auto}.modal.show{display:grid;place-items:center}.panel{background:#fff;border-radius:16px;padding:24px;width:min(600px,100%);max-height:90vh;overflow:auto}.panel h2{margin-top:0;color:var(--navy)}.panel label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}.panel input,.panel textarea{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:8px;font:inherit}.panel .row{display:flex;gap:10px}.panel .row>*{flex:1}.close{float:right;border:0;background:#edf2f7;padding:8px 12px;border-radius:8px;cursor:pointer}.hint{font-size:12px;color:var(--muted)}
+@media(max-width:760px){nav{gap:12px;font-size:12px}nav a:not(.nav-cta){display:none}.hero{padding:55px 0}.hero-grid,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:400px}.grid{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:1fr}.section-head h2{font-size:27px}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.nav-cta{padding:9px 11px}.brand{font-size:14px}.hero h1{font-size:38px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><div class="logo">⚒</div><div>GAURAV HARDWARE<small>WHOLESALE & TRADING</small></div></a>
+<nav><a href="#home">Home</a><a href="#products">Products</a><a href="#brands">Brands</a><a href="#contact">Contact</a><a class="nav-cta" href="https://wa.me/918579010601" target="_blank" rel="noopener">WhatsApp Us</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">YOUR LOCAL HARDWARE PARTNER</div><h1>Quality Products.<br><span>Wholesale Value.</span></h1>
+<p>Pipe fittings, sanitary ware, hardware, tools and everyday accessories — serving customers and businesses from Hajipur, Bihar.</p>
+<div class="actions"><a class="btn" href="#products">Explore Products →</a><a class="btn-outline" href="https://wa.me/918579010601?text=Hello%20Gaurav%20Hardware%2C%20I%20want%20to%20enquire%20about%20products." target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+</div><div class="hero-card"><div class="tool">🔧</div><h3>GAURAV HARDWARE</h3><p>Wholesale • Retail Enquiries • Trading</p></div>
+</div></section>
+<div class="trust"><div class="wrap trust-row"><div><span>✓</span> Product Variety</div><div><span>✓</span> Wholesale Enquiries</div><div><span>✓</span> Convenient WhatsApp Contact</div></div></div>
+<section id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">WHAT WE OFFER</div><h2>Product Categories</h2><p>Explore our key product ranges. Contact us for availability and pricing.</p></div>
+<div class="grid" id="categories">
+<div class="category"><div class="cat-icon">🚰</div><h3>Pipe Fittings</h3><p>Fittings and plumbing essentials for different requirements.</p></div>
+<div class="category"><div class="cat-icon">🛁</div><h3>Sanitary Ware</h3><p>Bathroom and sanitation products for home and projects.</p></div>
+<div class="category"><div class="cat-icon">🧰</div><h3>Hardware</h3><p>Useful hardware supplies for everyday jobs and projects.</p></div>
+<div class="category"><div class="cat-icon">🔨</div><h3>Hand Tools</h3><p>Practical tools for repair, installation and workshop use.</p></div>
+<div class="category"><div class="cat-icon">⚡</div><h3>Power Tools</h3><p>Power tool range for professional and general use.</p></div>
+<div class="category"><div class="cat-icon">🔩</div><h3>Nuts & Bolts</h3><p>Fasteners and accessories in multiple requirements.</p></div>
+<div class="category"><div class="cat-icon">💿</div><h3>Cutting Discs</h3><p>Abrasive cutting and grinding accessories.</p></div>
+<div class="category"><div class="cat-icon">📦</div><h3>Other Accessories</h3><p>Ask us about additional hardware and plumbing items.</p></div>
+<div class="category"><div class="cat-icon">🏗️</div><h3>Bulk Requirements</h3><p>Contact us for wholesale and quantity-based enquiries.</p></div>
+</div></div></section>
+<section class="feature-band"><div class="wrap"><div class="section-head"><div class="eyebrow">WHY CONTACT US</div><h2>For Home, Shop & Project Needs</h2><p>Tell us what you need and our team can help with product enquiries.</p></div>
+<div class="feature-grid"><div class="feature"><b>Wholesale Enquiries</b><p>Share your product list and required quantity to enquire about bulk pricing.</p></div><div class="feature"><b>Quick WhatsApp Contact</b><p>Send an enquiry directly from your phone without a complicated checkout.</p></div><div class="feature"><b>Local Store</b><p>Visit us at Satihara Chowk on NH 22, Muzaffarpur Road, Hajipur.</p></div></div></div></section>
+<section id="brands"><div class="wrap"><div class="section-head"><div class="eyebrow">BRANDS WE DEAL IN</div><h2>Our Featured Brands</h2><p>Brand availability may vary by product and stock.</p></div><div class="brands"><div class="brand-pill">WATERTEC</div><div class="brand-pill">PRINCE</div><div class="brand-pill">SHIVA</div></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">GET IN TOUCH</div><h2>Visit Gaurav Hardware</h2><p>For product availability, wholesale pricing and other enquiries.</p></div>
+<div class="contact-grid"><div class="contact-card"><h3>Store Address</h3><p><strong>Gaurav Hardware</strong><br>Satihara Chowk, NH 22, Muzaffarpur Road,<br>Hajipur, Vaishali, Bihar, India</p><p>WhatsApp / Phone: <strong>+91 85790 10601</strong></p><div class="contact-actions"><a class="btn" href="https://wa.me/918579010601" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn-outline" href="https://www.google.com/maps/search/?api=1&query=Satihara+Chowk+NH+22+Muzaffarpur+Road+Hajipur+Vaishali+Bihar" target="_blank" rel="noopener">Open Map</a></div></div>
+<div class="contact-card"><h3>Send a Product Enquiry</h3><p>Tell us the item and quantity you are looking for. We’ll open WhatsApp with your message.</p><label for="item" style="display:block;color:#fff;font-size:13px">Product / Requirement</label><input id="item" placeholder="e.g. PVC pipe fitting, 50 pieces" style="width:100%;padding:12px;border:0;border-radius:8px;margin:6px 0 12px"><button class="btn" onclick="sendEnquiry()">Send Enquiry on WhatsApp</button></div></div>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><div>© <span id="year"></span> Gaurav Hardware. All rights reserved.</div><div>Wholesale & Trading · Hajipur, Bihar</div></div></footer>
+<button class="admin-toggle" onclick="openAdmin()">⚙ Admin</button>
+<div class="modal" id="adminModal" role="dialog" aria-modal="true" aria-label="Admin panel"><div class="panel"><button class="close" onclick="closeAdmin()">Close ✕</button><h2>Website Admin</h2><p class="hint">This starter version stores edits only in this browser on this device. It is not a secure online admin system yet.</p>
+<label for="adminPass">Demo access code</label><input id="adminPass" type="password" placeholder="Enter demo code">
+<button class="btn" style="margin-top:10px" onclick="unlockAdmin()">Unlock</button>
+<div id="adminFields" style="display:none"><label for="notice">Homepage announcement</label><textarea id="notice" rows="3" placeholder="Write a short announcement"></textarea><button class="btn" style="margin-top:10px" onclick="saveNotice()">Save announcement</button><p class="hint" id="savedMsg"></p><p class="hint">Demo code: GH2026. Change this before any public use. A real multi-user admin panel needs hosting, authentication and a database.</p></div>
+</div></div>
+<script>
+const phone='918579010601';
+document.getElementById('year').textContent=new Date().getFullYear();
+function sendEnquiry(){const item=document.getElementById('item').value.trim();const msg=item?`Hello Gaurav Hardware, I want to enquire about: ${item}. Please share availability and pricing.`:'Hello Gaurav Hardware, please share product details and pricing.';window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`,'_blank')}
+function openAdmin(){document.getElementById('adminModal').classList.add('show')}
+function closeAdmin(){document.getElementById('adminModal').classList.remove('show')}
+function unlockAdmin(){if(document.getElementById('adminPass').value==='GH2026'){document.getElementById('adminFields').style.display='block';document.getElementById('notice').value=localStorage.getItem('gh_notice')||''}else{alert('Incorrect demo code')}}
+function saveNotice(){const value=document.getElementById('notice').value;localStorage.setItem('gh_notice',value);document.getElementById('savedMsg').textContent='Saved in this browser. To display this online, connect a real content management system.'}
+</script>
+</body></html>
